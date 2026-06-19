@@ -1,0 +1,38 @@
+def chatbot_response(user_input):
+
+    if user_input == "hello":
+        return "Hello! Welcome to the Basic Chatbot. I'm here to answer simple questions and have a conversation with you. How can I assist you today?"
+
+    elif user_input == "how are you":
+        return "I'm doing great! Thank you for asking. I am always ready to help and chat with you."
+
+    elif user_input == "what is your name":
+        return "My name is Python Chatbot. I was created as part of a Python programming project."
+
+    elif user_input == "who created you":
+        return "I was developed using Python as part of the CodeAlpha Python Programming Internship."
+
+    elif user_input == "what can you do":
+        return "I can respond to predefined questions, have simple conversations, and demonstrate the basics of chatbot development using Python."
+
+    elif user_input == "thank you":
+        return "You're welcome! I'm happy to help."
+
+    elif user_input == "bye":
+        return "Goodbye! Thank you for chatting with me. Have a wonderful day ahead."
+
+    else:
+        return "Sorry, I don't understand that. Please try asking something like 'hello', 'how are you', 'what is your name', or 'what can you do'."
+print("===== BASIC CHATBOT =====")
+print("Type 'bye' to exit.")
+
+while True:
+
+    user_message = input("\nYou: ").lower()
+
+    response = chatbot_response(user_message)
+
+    print("Bot:", response)
+
+    if user_message == "bye":
+        break
